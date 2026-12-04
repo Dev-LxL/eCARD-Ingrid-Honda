@@ -587,3 +587,270 @@ footer span:last-child { overflow-wrap: anywhere; text-wrap: balance; }
     line-height: 1.16;
   }
 }
+
+
+/* LXL-INGRID-MOBILE-NAV-BI-V1 */
+@media (max-width: 800px) {
+  .mobile-nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+
+  .mobile-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 54px;
+    text-decoration: none;
+  }
+
+  .mobile-nav .lxl-bi-icon {
+    display: block;
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    fill: currentColor;
+  }
+
+  .mobile-nav a:focus-visible {
+    outline: 2px solid #bc091b;
+    outline-offset: -3px;
+    border-radius: 7px;
+  }
+}
+
+
+/* LXL-INGRID-BOOTSTRAP-ICONS-GLOBAL-V1 */
+.icon use,
+.zoom-symbol svg use {
+  pointer-events: none;
+}
+
+.zoom-symbol svg {
+  fill: currentColor;
+  stroke: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon,
+  .zoom-symbol svg {
+    transition: none;
+  }
+}
+
+
+/* LXL-INGRID-ICONOS-VISUALES-V2 */
+/* Presentación institucional Bootstrap Icons. */
+
+/* Iconos Bootstrap con relleno correctamente visible. */
+svg.icon {
+  fill: currentColor;
+  stroke: none;
+  width: 1.2em;
+  height: 1.2em;
+  flex-shrink: 0;
+  vertical-align: -0.18em;
+}
+
+/* Iconos en botones principales y catálogo. */
+.btn .icon,
+.bike-actions .icon,
+.contact-links .icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Accesos rápidos con mayor presencia visual. */
+.quick .quick-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  color: #bd1028;
+  background: #fff0f2;
+  border: 1px solid #f1cbd1;
+  box-shadow: 0 5px 15px rgba(145, 10, 34, .09);
+}
+
+.quick .quick-icon .icon {
+  width: 27px;
+  height: 27px;
+}
+
+/* Navegación y controles del carrusel. */
+.arrows .icon,
+.photo-viewer-close .icon {
+  width: 23px;
+  height: 23px;
+}
+
+.zoom-symbol svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+  stroke: none;
+}
+
+/* Estados accesibles sin modificar acciones. */
+.quick a:focus-visible .quick-icon,
+.quick button:focus-visible .quick-icon {
+  outline: 2px solid #bd1028;
+  outline-offset: 3px;
+}
+
+/* Barra inferior móvil. */
+@media (max-width: 800px) {
+  .mobile-nav .lxl-bi-icon {
+    width: 25px;
+    height: 25px;
+    fill: currentColor;
+    stroke: none;
+  }
+
+  .mobile-nav a {
+    gap: 5px;
+    min-height: 54px;
+  }
+
+  .quick .quick-icon {
+    width: 49px;
+    height: 49px;
+    border-radius: 14px;
+  }
+
+  .quick .quick-icon .icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quick .quick-icon {
+    transition: none;
+  }
+}
+
+
+/* LXL-INGRID-CTA-ICONOS-SEMANTICOS-V1 */
+
+/* Iconos de WhatsApp en llamadas a la acción. */
+a[data-whatsapp].btn .icon {
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+  stroke: none;
+  flex-shrink: 0;
+}
+
+/* Botones secundarios de la tarjeta digital. */
+.card-save-actions .btn .icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+/* Iconografía de los accesos rápidos. */
+.lxl-actions .quick-icon .icon {
+  display: block;
+  width: 26px;
+  height: 26px;
+  fill: currentColor;
+  stroke: none;
+}
+
+/* Evitar iconos comprimidos en pantallas pequeñas. */
+@media (max-width: 600px) {
+  .card-save-actions .btn .icon {
+    width: 21px;
+    height: 21px;
+  }
+
+  .lxl-actions .quick-icon .icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+
+/* LXL-INGRID-ICONOGRAFIA-V3 */
+
+/* Sistema visual Bootstrap: relleno y proporciones. */
+svg.icon {
+  fill: currentColor;
+  stroke: none;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.btn .icon {
+  width: 21px;
+  height: 21px;
+}
+
+.quick .quick-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  color: #bd1028;
+  background: #fff1f3;
+  border: 1px solid #f0c9d0;
+}
+
+.quick .quick-icon .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.payment-icon-wrap {
+  display: grid;
+  place-items: center;
+}
+
+.payment-icon-wrap .payment-icon {
+  display: block;
+  width: 30px;
+  height: 30px;
+  fill: currentColor;
+  stroke: none;
+}
+
+.card-save-actions .icon,
+.bike-actions .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.arrows .icon {
+  width: 24px;
+  height: 24px;
+}
+
+.zoom-symbol svg {
+  width: 25px;
+  height: 25px;
+  fill: currentColor;
+  stroke: none;
+}
+
+@media (max-width: 800px) {
+  .mobile-nav .lxl-bi-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .quick .quick-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+  }
+
+  .quick .quick-icon .icon {
+    width: 25px;
+    height: 25px;
+  }
+}
